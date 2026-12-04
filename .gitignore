@@ -117,4 +117,8 @@ all.config
 *.kdev4
 
 # fetched Android config fragments
+arch/arm64/boot/dts/exynos/exynos9810-star2lte_eur_open_26.dtb
+arch/arm64/boot/dts/exynos/exynos9810-star2lte_eur_open_26.dtb.reverse.dts
+drivers/gator_5.27/gator_src_md5.h
+tools/bpf/resolve_btfids/resolve_btfids
 kernel/configs/android-*.cfg
