@@ -61,7 +61,7 @@ static char *panel_state_names[] = {
 
 static int boot_panel_id;
 int panel_log_level = 6;
-unsigned int fix_green_screen = 0;
+unsigned int fix_green_screen = 1;
 #ifdef CONFIG_SUPPORT_PANEL_SWAP
 static int connect_panel = PANEL_CONNECT;
 #endif
